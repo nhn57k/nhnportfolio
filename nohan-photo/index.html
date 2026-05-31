@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nohan Photographie — Automobile · Moto · Aviation · Metz</title>
+
+<!-- SEO META -->
+<meta name="description" content="Nohan, photographe passionné basé à Metz (Grand Est). Spécialisé en photographie automobile, moto et aviation. Shootings pour particuliers, événementiel, meetings aériens et planespotting.">
+<meta name="keywords" content="photographe Metz, photographie automobile Metz, photographe moto Grand Est, photographie aviation, planespotting, meeting aérien, photographe événementiel Moselle">
+<meta name="author" content="Nohan Photographie">
+<meta name="robots" content="index, follow">
+<meta name="geo.region" content="FR-GES">
+<meta name="geo.placename" content="Metz">
+
+<!-- OPEN GRAPH (partage réseaux sociaux) -->
+<meta property="og:title" content="Nohan Photographie — Automobile · Moto · Aviation">
+<meta property="og:description" content="Photographe passionné basé à Metz. Automobile, moto, aviation, événementiel.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nohan-photographie.fr">
+<meta property="og:image" content="https://nohan-photographie.fr/og-image.jpg">
+<meta property="og:locale" content="fr_FR">
+
+<!-- TWITTER CARD -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nohan Photographie">
+<meta name="twitter:description" content="Photographe automobile · moto · aviation — Metz, Grand Est">
+
+<!-- SCHEMA.ORG (données structurées pour Google) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Nohan Photographie",
+  "description": "Photographe spécialisé en automobile, moto et aviation basé à Metz",
+  "address": { "@type": "PostalAddress", "addressLocality": "Metz", "addressRegion": "Grand Est", "addressCountry": "FR" },
+  "sameAs": ["https://www.instagram.com/shotby.nhn?igsh=MW45b2lmemtjbmtjMA%3D%3D&utm_source=qr","https://www.tiktok.com/@nhn.photographie?_r=1&_t=ZN-96p19QV5oT0"],
+  "priceRange": "€€"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#050507;--surface:rgba(255,255,255,.04);--border:rgba(255,255,255,.09);
+  --bh:rgba(255,255,255,.18);--text:#eceae6;--muted:rgba(236,234,230,.45);
+  --dim:rgba(236,234,230,.22);--accent:#4f9eff;--a2:#7bb8ff;--r:18px;--rl:28px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;cursor:none;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+/* CURSOR */
+#cur{position:fixed;pointer-events:none;z-index:9999;transform:translate(0,0);transition:opacity .2s;filter:drop-shadow(0 0 6px rgba(79,158,255,.5))}
+#cur svg{display:block;transition:transform .15s}
+#cur-ring{position:fixed;width:32px;height:32px;border:1px solid rgba(79,158,255,.35);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .3s,height .3s,opacity .3s,transform .1s ease-out}
+.cx #cur svg{transform:scale(1.25)}
+.cx #cur-ring{width:0;height:0;opacity:0}
+@media(max-width:768px){#cur,#cur-ring{display:none}body{cursor:auto}}
+
+/* GRAIN */
+body::after{content:'';position:fixed;inset:0;z-index:9990;pointer-events:none;opacity:.3;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");animation:gr 6s steps(8) infinite}
+@keyframes gr{0%,100%{transform:translate(0,0)}25%{transform:translate(-1%,2%)}50%{transform:translate(2%,-1%)}75%{transform:translate(-2%,1%)}}
+
+/* TEXT HOVER SCALE */
+p, h1, h2, h3, h4, li, .about-bio, .s-title, .h-name, .h-tagline,
+.tarif-price, .tarif-note, .stat-n, .stat-l, .cnt-n, .cnt-l,
+.gear-item, .c-left span, .c-left small, .disc-card p, .disc-card h3,
+.origin-card p, .tl-card p, .tl-card h3, .loc-text strong {
+  display: inline-block;
+  transition: transform .25s cubic-bezier(.34,1.4,.64,1);
+}
+p:hover, h1:hover, h2:hover, h3:hover, h4:hover,
+.about-bio:hover, .s-title:hover, .h-tagline:hover,
+.tarif-price:hover, .tarif-note:hover, .stat-n:hover, .stat-l:hover,
+.cnt-n:hover, .cnt-l:hover, .gear-item:hover, .c-left span:hover,
+.c-left small:hover, .disc-card p:hover, .disc-card h3:hover,
+.origin-card p:hover, .loc-text strong:hover {
+  transform: scale(1.04);
+}
+.h-name:hover { transform: scale(1.02); }
+.s-title:hover { transform: scale(1.03); }
+.tarif-price:hover { transform: scale(1.06); }
+.stat-n:hover { transform: scale(1.08); }
+
+/* LOADER */
+#loader{position:fixed;inset:0;background:var(--bg);z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;transition:opacity .7s,visibility .7s}
+#loader.out{opacity:0;visibility:hidden}
+.ld-name{font-family:'Bebas Neue',sans-serif;font-size:52px;letter-spacing:.12em;opacity:0;animation:fu .6s .2s forwards}
+.ld-sub{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);opacity:0;animation:fu .5s .5s forwards}
+.ld-track{width:180px;height:1px;background:rgba(255,255,255,.08);border-radius:1px;overflow:hidden;opacity:0;animation:fu .4s .6s forwards}
+.ld-fill{height:100%;background:var(--accent);width:0;transition:width 1.4s cubic-bezier(.4,0,.2,1)}
+
+/* DYNAMIC ISLAND */
+#di{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:#000;border-radius:50px;padding:9px 16px;display:flex;flex-direction:column;z-index:1000;cursor:pointer;box-shadow:0 0 0 1px rgba(255,255,255,.07),0 16px 48px rgba(0,0,0,.7);transition:all .5s cubic-bezier(.34,1.4,.64,1);min-width:152px}
+#di.exp{min-width:300px;border-radius:36px;padding:14px 20px}
+.di-r1{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.di-pill{width:7px;height:7px;border-radius:50%;background:#1a1a1a;border:1.5px solid rgba(255,255,255,.12);flex-shrink:0}
+.di-label{font-size:11.5px;color:rgba(255,255,255,.65);letter-spacing:.02em;flex:1}
+.di-live{display:flex;align-items:center;gap:5px;font-size:10px;color:rgba(255,255,255,.4);letter-spacing:.05em}
+.di-dot{width:5px;height:5px;background:var(--accent);border-radius:50%;box-shadow:0 0 6px var(--accent);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.di-more{display:none;flex-direction:column;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.07)}
+#di.exp .di-more{display:flex}
+.di-info{display:flex;justify-content:space-between;font-size:11px}
+.di-info span:first-child{color:rgba(255,255,255,.38)}.di-info span:last-child{color:rgba(255,255,255,.8)}
+
+/* NAV */
+nav{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:rgba(8,8,12,.8);backdrop-filter:blur(32px) saturate(1.6);-webkit-backdrop-filter:blur(32px) saturate(1.6);border:1px solid rgba(255,255,255,.09);border-radius:60px;padding:9px 24px;display:flex;gap:28px;z-index:900;box-shadow:0 4px 32px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06)}
+@media(max-width:600px){nav{gap:16px;padding:9px 16px;bottom:14px}}
+nav a{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;cursor:none;transition:color .25s;font-weight:400}
+nav a:hover,nav a.on{color:var(--a2)}
+
+/* HERO */
+#hero{height:100vh;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding-bottom:100px;padding-right:0}
+.h-bg{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse 90% 70% at 65% 25%,rgba(79,158,255,.06) 0%,transparent 65%),radial-gradient(ellipse 60% 50% at 15% 85%,rgba(191,90,242,.05) 0%,transparent 60%),radial-gradient(ellipse 40% 40% at 80% 75%,rgba(79,158,255,.03) 0%,transparent 55%),linear-gradient(160deg,#060610 0%,#050507 50%,#080608 100%)}
+/* Animated grid lines — cinematic */
+.h-grid{position:absolute;inset:0;z-index:1;pointer-events:none;background-image:linear-gradient(rgba(79,158,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(79,158,255,.025) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 0%,transparent 100%)}
+.h-content{position:relative;z-index:2;padding:0 52px;max-width:900px}
+@media(max-width:600px){.h-content{padding:0 24px}}
+.h-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(79,158,255,.3);border-radius:30px;padding:5px 14px;margin-bottom:28px;font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--a2);background:rgba(79,158,255,.06);opacity:0;animation:fu .6s .4s forwards}
+.h-tag-dot{width:5px;height:5px;background:var(--accent);border-radius:50%;animation:blink 2s infinite}
+.h-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,8vw,120px);line-height:.92;letter-spacing:.03em;color:var(--text);opacity:0;animation:fu .8s .55s forwards}
+.h-name em{font-style:normal;color:transparent;-webkit-text-stroke:1px rgba(236,234,230,.3)}
+.h-tagline{font-family:'Instrument Serif',serif;font-size:clamp(15px,2vw,19px);font-style:italic;color:var(--muted);margin:20px 0 36px;line-height:1.65;max-width:460px;opacity:0;animation:fu .7s .75s forwards}
+.h-ctas{display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fu .7s .9s forwards}
+.btn-fill{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:#fff;padding:12px 28px;border-radius:50px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:500;text-decoration:none;cursor:none;transition:all .4s cubic-bezier(.34,1.4,.64,1);box-shadow:0 0 32px rgba(79,158,255,.25)}
+.btn-fill:hover{background:#6aaaff;transform:scale(1.04);box-shadow:0 0 48px rgba(79,158,255,.4)}
+.btn-ghost{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--bh);color:var(--text);padding:12px 28px;border-radius:50px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:none;transition:all .35s}
+.btn-ghost:hover{background:var(--surface);border-color:rgba(255,255,255,.3)}
+.h-scroll{position:absolute;right:48px;bottom:48px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;opacity:0;animation:fi .8s 1.4s forwards}
+@media(max-width:768px){.h-scroll{display:none}}
+.h-brand{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(14px,1.8vw,22px);
+  letter-spacing:.18em;color:var(--muted);
+  margin-bottom:16px;opacity:0;animation:fu .5s .2s forwards;
+}
+
+/* LANGUE SELECTOR */
+#lang-btn{
+  position:fixed;top:14px;right:20px;z-index:1001;
+  background:rgba(0,0,0,.75);backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,.1);border-radius:50px;
+  padding:7px 14px;display:flex;align-items:center;gap:8px;
+  cursor:pointer;font-size:12px;color:rgba(255,255,255,.7);
+  transition:all .3s;font-family:inherit;
+}
+#lang-btn:hover{background:rgba(255,255,255,.1);color:#fff}
+#lang-flag{font-size:14px}
+#lang-menu{
+  position:fixed;top:52px;right:20px;z-index:1001;
+  background:rgba(10,10,14,.95);backdrop-filter:blur(24px);
+  -webkit-backdrop-filter:blur(24px);
+  border:1px solid rgba(255,255,255,.1);border-radius:16px;
+  overflow:hidden;display:none;flex-direction:column;min-width:160px;
+  box-shadow:0 16px 48px rgba(0,0,0,.6);
+}
+#lang-menu.open{display:flex}
+.lang-opt{
+  display:flex;align-items:center;gap:10px;
+  padding:11px 16px;font-size:13px;color:rgba(255,255,255,.7);
+  cursor:pointer;transition:background .2s;border:none;background:none;
+  font-family:inherit;text-align:left;width:100%;
+}
+.lang-opt:hover{background:rgba(255,255,255,.07);color:#fff}
+.lang-opt.active{color:var(--accent)}
+.lang-opt span:first-child{font-size:16px}
+
+.h-scroll span{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);writing-mode:vertical-rl}
+.scroll-bar{width:1px;height:52px;background:linear-gradient(to bottom,var(--accent),transparent);animation:sa 2.2s ease-in-out infinite}
+@keyframes sa{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}50.01%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@keyframes fu{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+
+/* SECTIONS */
+section{padding:110px 0}
+@media(max-width:768px){section{padding:72px 0}}
+.wrap{max-width:1240px;margin:0 auto;padding:0 44px}
+@media(max-width:600px){.wrap{padding:0 20px}}
+.s-eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.s-eyebrow.v{opacity:1;transform:none}
+.s-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(40px,5.5vw,74px);line-height:1;letter-spacing:.02em;opacity:0;transform:translateY(20px);transition:opacity .7s .1s,transform .7s .1s}
+.s-title.v{opacity:1;transform:none}
+
+/* ABOUT */
+#about{background:linear-gradient(180deg,var(--bg) 0%,#070710 50%,var(--bg) 100%)}
+.about-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start;margin-top:56px}
+@media(max-width:860px){.about-layout{grid-template-columns:1fr}}
+.about-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--rl);padding:40px;position:relative;overflow:hidden;opacity:0;transform:translateX(-20px);transition:opacity .8s,transform .8s}
+.about-card.v{opacity:1;transform:none}
+.about-card::before{content:'';position:absolute;top:-60px;right:-60px;width:220px;height:220px;background:radial-gradient(circle,rgba(79,158,255,.07) 0%,transparent 70%);pointer-events:none}
+.about-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.025) 0%,transparent 55%);border-radius:inherit;pointer-events:none}
+.avatar-row{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+.avatar{width:64px;height:64px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,#1a1f2e,#111318);border:1.5px solid rgba(79,158,255,.25);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--a2);letter-spacing:.05em;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.avatar-name h3{font-size:17px;font-weight:500;letter-spacing:.01em}
+.avatar-name p{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.about-bio{font-family:'Instrument Serif',serif;font-size:16.5px;line-height:1.8;color:rgba(236,234,230,.7);margin-bottom:32px}
+.about-bio strong{color:var(--text);font-weight:400}
+.gear-block{background:rgba(0,0,0,.35);border-radius:14px;padding:18px 20px;border:1px solid rgba(255,255,255,.06);margin-bottom:28px}
+.gear-block h4{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.gear-list{display:flex;flex-direction:column;gap:7px}
+.gear-item{display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(236,234,230,.75)}
+.gear-dot{width:4px;height:4px;border-radius:50%;background:var(--accent);flex-shrink:0}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.soc-btn{display:flex;align-items:center;gap:8px;padding:9px 18px;border-radius:50px;border:1px solid var(--bh);font-size:12px;color:var(--text);text-decoration:none;cursor:none;transition:all .3s;letter-spacing:.03em}
+.soc-btn:hover{background:var(--surface);border-color:var(--a2);color:var(--a2)}
+.soc-btn svg{width:15px;height:15px}
+.about-right{display:flex;flex-direction:column;gap:16px;opacity:0;transform:translateX(20px);transition:opacity .8s .15s,transform .8s .15s}
+.about-right.v{opacity:1;transform:none}
+.stat-big{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:28px 24px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.stat-item{text-align:center}
+.stat-n{font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--text);line-height:1;letter-spacing:.02em}
+.stat-n span{font-size:28px;color:var(--a2)}
+.stat-l{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.origin-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:28px;position:relative;overflow:hidden}
+.origin-card::before{content:'✈';position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:64px;opacity:.04;pointer-events:none}
+.origin-card h4{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.origin-card p{font-family:'Instrument Serif',serif;font-style:italic;font-size:16px;line-height:1.75;color:rgba(236,234,230,.65)}
+.origin-card p strong{color:var(--text);font-style:normal;font-weight:400}
+.location-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:20px 24px;display:flex;align-items:center;gap:14px}
+.loc-icon{width:40px;height:40px;border-radius:12px;background:rgba(79,158,255,.1);border:1px solid rgba(79,158,255,.2);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.loc-text p{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.loc-text strong{font-size:15px;font-weight:500;display:block;margin-top:2px}
+
+/* DISCIPLINES */
+#disciplines{background:linear-gradient(180deg,var(--bg) 0%,#060609 100%)}
+.disc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:52px}
+@media(max-width:700px){.disc-grid{grid-template-columns:1fr}}
+.disc-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--rl);padding:36px 32px;position:relative;overflow:hidden;opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s,border-color .35s,background .35s}
+.disc-card.v{opacity:1;transform:none}
+.disc-card:hover{background:rgba(255,255,255,.06);border-color:rgba(79,158,255,.25)}
+.disc-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.02) 0%,transparent 60%);pointer-events:none;border-radius:inherit}
+.disc-icon{font-size:36px;margin-bottom:20px;display:block}
+.disc-card h3{font-family:'Bebas Neue',sans-serif;font-size:32px;letter-spacing:.04em;margin-bottom:10px}
+.disc-card p{font-size:13.5px;color:var(--muted);line-height:1.7}
+.disc-tag{display:inline-block;margin-top:18px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--a2);background:rgba(79,158,255,.08);border:1px solid rgba(79,158,255,.18);border-radius:20px;padding:3px 12px}
+
+/* COLLABS */
+#collabs{background:var(--bg);overflow:hidden;padding-bottom:80px}
+.collabs-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:44px;flex-wrap:wrap;gap:16px}
+.collabs-hint{font-size:11px;color:var(--dim);letter-spacing:.08em;display:flex;align-items:center;gap:7px}
+.carousel-outer{position:relative}
+.carousel-outer::before,.carousel-outer::after{content:'';position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none}
+.carousel-outer::before{left:0;background:linear-gradient(to right,var(--bg),transparent)}
+.carousel-outer::after{right:0;background:linear-gradient(to left,var(--bg),transparent)}
+.carousel-track-wrap{overflow:hidden;cursor:grab}
+.carousel-track-wrap:active{cursor:grabbing}
+.carousel-track-wrap.dragging{user-select:none}
+.carousel-track{display:flex;gap:14px;width:max-content;will-change:transform}
+.cc{flex-shrink:0;width:210px;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:22px 20px 18px;display:flex;flex-direction:column;align-items:center;transition:border-color .3s,background .3s,transform .3s;position:relative;overflow:hidden}
+.cc::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.025) 0%,transparent 55%);border-radius:inherit;pointer-events:none}
+.cc:hover{border-color:rgba(79,158,255,.3);background:rgba(255,255,255,.07);transform:translateY(-4px)}
+.cc-avatar{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#1a1f2e,#111318);border:1.5px solid rgba(79,158,255,.2);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:22px;color:var(--a2);letter-spacing:.05em;margin-bottom:13px;position:relative;flex-shrink:0}
+.cc-avatar::after{content:'';position:absolute;bottom:1px;right:1px;width:13px;height:13px;border-radius:50%;border:2px solid #050507;background:var(--cc,var(--accent))}
+.cc[data-cat="moto"]{--cc:#ff6b35}.cc[data-cat="auto"]{--cc:#4f9eff}.cc[data-cat="event"]{--cc:#30d158}.cc[data-cat="avion"]{--cc:#bf5af2}.cc[data-cat="nature"]{--cc:#34c759}.cc[data-cat="spot"]{--cc:#ffd60a}
+.cc-handle{font-size:13px;font-weight:500;color:var(--text);letter-spacing:.01em;text-align:center;margin-bottom:5px}
+.cc-desc{font-size:11px;color:var(--muted);text-align:center;line-height:1.5;margin-bottom:12px;flex:1}
+.cc-cat{font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--cc,var(--accent));background:rgba(79,158,255,.06);border:1px solid rgba(79,158,255,.14);border-radius:20px;padding:3px 10px;margin-bottom:12px}
+.cc[data-cat="moto"] .cc-cat{background:rgba(255,107,53,.06);border-color:rgba(255,107,53,.18)}
+.cc[data-cat="event"] .cc-cat{background:rgba(48,209,88,.06);border-color:rgba(48,209,88,.18)}
+.cc[data-cat="avion"] .cc-cat{background:rgba(191,90,242,.06);border-color:rgba(191,90,242,.18)}
+.cc[data-cat="nature"] .cc-cat{background:rgba(52,199,89,.06);border-color:rgba(52,199,89,.18)}
+.cc[data-cat="spot"] .cc-cat{background:rgba(255,214,10,.06);border-color:rgba(255,214,10,.18)}
+.cc-btn{display:inline-flex;align-items:center;gap:6px;background:rgba(79,158,255,.1);border:1px solid rgba(79,158,255,.2);border-radius:30px;padding:6px 14px;font-size:11px;color:var(--a2);text-decoration:none;transition:all .25s;letter-spacing:.02em;cursor:none;width:100%;justify-content:center}
+.cc-btn:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cc[data-cat="moto"] .cc-btn{background:rgba(255,107,53,.1);border-color:rgba(255,107,53,.25);color:#ff6b35}
+.cc[data-cat="moto"] .cc-btn:hover{background:#ff6b35;color:#fff;border-color:#ff6b35}
+.cc[data-cat="event"] .cc-btn{background:rgba(48,209,88,.1);border-color:rgba(48,209,88,.25);color:#30d158}
+.cc[data-cat="event"] .cc-btn:hover{background:#30d158;color:#fff;border-color:#30d158}
+.cc[data-cat="avion"] .cc-btn{background:rgba(191,90,242,.1);border-color:rgba(191,90,242,.25);color:#bf5af2}
+.cc[data-cat="avion"] .cc-btn:hover{background:#bf5af2;color:#fff;border-color:#bf5af2}
+.cc[data-cat="spot"] .cc-btn{background:rgba(255,214,10,.1);border-color:rgba(255,214,10,.25);color:#ffd60a}
+.cc[data-cat="spot"] .cc-btn:hover{background:#ffd60a;color:#000;border-color:#ffd60a}
+.cc[data-cat="nature"] .cc-btn{background:rgba(52,199,89,.1);border-color:rgba(52,199,89,.25);color:#34c759}
+.cc[data-cat="nature"] .cc-btn:hover{background:#34c759;color:#fff;border-color:#34c759}
+.collabs-count{display:flex;align-items:center;gap:28px;margin-top:32px;padding-top:28px;border-top:1px solid rgba(255,255,255,.06);flex-wrap:wrap}
+.cnt-item{text-align:center}
+.cnt-n{font-family:'Bebas Neue',sans-serif;font-size:36px;color:var(--text);line-height:1}
+.cnt-l{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-top:4px}
+
+/* GALLERY */
+#gallery{background:var(--bg)}
+.filter-row{display:flex;gap:8px;margin:40px 0 36px;flex-wrap:wrap;opacity:0;transition:opacity .5s .2s}
+.filter-row.v{opacity:1}
+.fb{padding:7px 18px;border-radius:50px;font-size:11px;letter-spacing:.07em;text-transform:uppercase;font-family:inherit;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:none;transition:all .25s}
+.fb:hover,.fb.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.grid{display:block}
+/* MASONRY */
+@media(max-width:520px){.grid{columns:1}}
+@media(min-width:521px) and (max-width:900px){.grid{columns:2;gap:10px}}
+@media(min-width:901px){.grid{columns:3;gap:14px}}
+.grid{column-gap:14px}
+.gi{break-inside:avoid;margin-bottom:14px;position:relative;border-radius:var(--r);overflow:hidden;cursor:none;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s,box-shadow .4s;display:block}
+.gi.v{opacity:1;transform:none}
+.gi:hover{box-shadow:0 20px 60px rgba(0,0,0,.55),0 0 0 1px rgba(79,158,255,.12)}
+.gi img{width:100%;height:auto;display:block;transition:transform .6s cubic-bezier(.25,.46,.45,.94),filter .4s;filter:brightness(.9) saturate(1.05)}
+.gi:hover img{transform:scale(1.07);filter:brightness(1) saturate(1.15)}
+.gi-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75) 0%,transparent 55%);opacity:0;transition:opacity .35s;display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+.gi:hover .gi-ov{opacity:1}
+.gi-ov h3{font-size:15px;font-weight:400;letter-spacing:.02em;color:#fff}
+.gi-ov p{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-top:3px}
+.gi-badge{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.55);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:3px 10px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);opacity:0;transform:translateY(-5px);transition:all .3s}
+.gi:hover .gi-badge{opacity:1;transform:none}
+
+/* TARIFS */
+#tarifs{background:linear-gradient(180deg,var(--bg) 0%,#07070f 100%)}
+.tarifs-intro{font-family:'Instrument Serif',serif;font-style:italic;font-size:17px;color:var(--muted);line-height:1.7;max-width:500px;margin-top:16px;margin-bottom:52px;opacity:0;transition:opacity .6s .2s,transform .6s .2s;transform:translateY(12px)}
+.tarifs-intro.v{opacity:1;transform:none}
+.tarifs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:780px){.tarifs-grid{grid-template-columns:1fr}}
+.tarif-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--rl);padding:36px 30px;position:relative;overflow:hidden;opacity:0;transform:translateY(20px);transition:opacity .6s,transform .6s,border-color .3s}
+.tarif-card.v{opacity:1;transform:none}
+.tarif-card:hover{border-color:rgba(79,158,255,.25)}
+.tarif-card.featured{border-color:rgba(79,158,255,.35);background:rgba(79,158,255,.04)}
+.tarif-badge{position:absolute;top:0;right:24px;background:var(--accent);color:#fff;font-size:9px;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:0 0 10px 10px}
+.tarif-icon{font-size:32px;margin-bottom:18px;display:block}
+.tarif-card h3{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:.04em;margin-bottom:8px}
+.tarif-price{font-family:'Bebas Neue',sans-serif;font-size:44px;color:var(--accent);letter-spacing:.02em;line-height:1;margin-bottom:6px}
+.tarif-price span{font-size:18px;color:var(--muted)}
+.tarif-note{font-size:11px;color:var(--dim);margin-bottom:24px;letter-spacing:.03em}
+.tarif-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.tarif-list li{display:flex;align-items:flex-start;gap:9px;font-size:13px;color:rgba(236,234,230,.75);line-height:1.5}
+.tarif-list li::before{content:'✓';color:var(--accent);font-size:12px;margin-top:1px;flex-shrink:0}
+.tarif-cta{display:block;text-align:center;padding:11px 20px;border-radius:50px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:none;transition:all .3s;border:1px solid rgba(79,158,255,.3);color:var(--a2)}
+.tarif-cta:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tarif-card.featured .tarif-cta{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tarif-card.featured .tarif-cta:hover{background:#6aaaff}
+.tarifs-note{margin-top:28px;padding:20px 24px;background:rgba(79,158,255,.04);border:1px solid rgba(79,158,255,.12);border-radius:16px;font-size:13px;color:var(--muted);line-height:1.65;opacity:0;transition:opacity .6s .3s;transform:translateY(10px);transition:opacity .6s .3s,transform .6s .3s}
+.tarifs-note.v{opacity:1;transform:none}
+.tarifs-note strong{color:var(--text);font-weight:500}
+
+/* CONTACT */
+#contact{background:var(--bg);text-align:center}
+.contact-wrap{max-width:620px;margin:48px auto 0;background:var(--surface);border:1px solid var(--border);border-radius:var(--rl);padding:48px 40px;position:relative;overflow:hidden;opacity:0;transform:translateY(20px);transition:opacity .8s .2s,transform .8s .2s}
+@media(max-width:600px){.contact-wrap{padding:32px 20px}}
+.contact-wrap.v{opacity:1;transform:none}
+.contact-wrap::before{content:'';position:absolute;bottom:-70px;left:50%;transform:translateX(-50%);width:260px;height:260px;background:radial-gradient(circle,rgba(79,158,255,.06) 0%,transparent 70%);pointer-events:none}
+.c-intro{font-family:'Instrument Serif',serif;font-style:italic;font-size:17px;line-height:1.75;color:var(--muted);margin-bottom:32px}
+.dispo-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(48,209,88,.08);border:1px solid rgba(48,209,88,.2);border-radius:30px;padding:6px 16px;margin-bottom:24px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#30d158}
+.dispo-dot{width:6px;height:6px;background:#30d158;border-radius:50%;box-shadow:0 0 8px #30d158;animation:blink 2s infinite}
+
+/* FORM */
+
+
+@media(max-width:520px){.form-row{grid-template-columns:1fr}}
+
+
+
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:rgba(79,158,255,.4);background:rgba(79,158,255,.04)}
+
+
+
+.btn-send:hover{background:#6aaaff;transform:scale(1.02)}
+
+
+
+.c-divider{display:flex;align-items:center;gap:12px;margin:24px 0;color:var(--dim);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.c-divider::before,.c-divider::after{content:'';flex:1;height:1px;background:rgba(255,255,255,.07)}
+.c-links{display:flex;flex-direction:column;gap:10px}
+.c-link{display:flex;align-items:center;gap:14px;padding:13px 18px;border-radius:14px;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.06);text-decoration:none;color:var(--text);cursor:none;transition:all .3s}
+.c-link:hover{background:rgba(79,158,255,.05);border-color:rgba(79,158,255,.2);transform:translateX(4px)}
+.c-ico{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.c-left{text-align:left;flex:1}
+.c-left small{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);display:block}
+.c-left span{font-size:14px;display:block;margin-top:2px}
+.c-arr{opacity:.25;margin-left:auto;font-size:16px;transition:opacity .3s,transform .3s}
+.c-link:hover .c-arr{opacity:.6;transform:translateX(4px)}
+
+
+/* LIGHTBOX */
+#lb{position:fixed;inset:0;z-index:9800;display:none;align-items:center;justify-content:center}
+#lb.open{display:flex}
+.lb-bg{position:absolute;inset:0;background:rgba(0,0,0,.92);backdrop-filter:blur(28px) saturate(1.4);-webkit-backdrop-filter:blur(28px) saturate(1.4)}
+.lb-box{position:relative;z-index:1;max-width:90vw;max-height:88vh;border-radius:var(--rl);overflow:hidden;box-shadow:0 48px 120px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.07);transform:scale(.94);opacity:0;transition:transform .4s cubic-bezier(.34,1.2,.64,1),opacity .4s}
+#lb.open .lb-box{transform:scale(1);opacity:1}
+#lb img{max-width:90vw;max-height:82vh;display:block;object-fit:contain}
+.lb-bar{position:absolute;top:-1px;left:50%;transform:translateX(-50%);background:#000;border-radius:0 0 24px 24px;padding:6px 18px;font-size:11px;color:rgba(255,255,255,.55);letter-spacing:.04em;white-space:nowrap;box-shadow:0 0 0 1px rgba(255,255,255,.06)}
+.lb-x{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;cursor:none;color:#fff;font-size:16px;transition:background .2s}
+.lb-x:hover{background:rgba(255,255,255,.2)}
+
+/* FOOTER */
+footer{padding:36px 44px;border-top:1px solid rgba(255,255,255,.05);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+@media(max-width:600px){footer{padding:24px 20px;flex-direction:column;text-align:center}}
+footer p{font-size:11px;color:var(--dim);letter-spacing:.04em}
+.f-seo{font-size:11px;color:var(--dim);letter-spacing:.04em}
+.f-socials{display:flex;gap:14px}
+.f-socials a{font-size:11px;color:var(--dim);text-decoration:none;letter-spacing:.06em;transition:color .25s;cursor:none}
+.f-socials a:hover{color:var(--a2)}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="ld-name">NOHAN</div>
+  <div class="ld-sub">Photographie · Metz</div>
+  <div class="ld-track"><div class="ld-fill" id="ldf"></div></div>
+</div>
+
+<!-- LANGUE -->
+<button id="lang-btn" onclick="toggleLang()"><span id="lang-flag">🇫🇷</span><span id="lang-name">FR</span></button>
+<div id="lang-menu">
+  <button class="lang-opt active" onclick="setLang('fr')"><span>🇫🇷</span><span>Français</span></button>
+  <button class="lang-opt" onclick="setLang('en')"><span>🇬🇧</span><span>English</span></button>
+  <button class="lang-opt" onclick="setLang('de')"><span>🇩🇪</span><span>Deutsch</span></button>
+  <button class="lang-opt" onclick="setLang('lu')"><span>🇱🇺</span><span>Lëtzebuergesch</span></button>
+</div>
+
+<div id="cur">
+  <svg width="22" height="28" viewBox="0 0 22 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M2 2L2 22L7.5 16.5L11 25L14 24L10.5 15.5L18 15.5L2 2Z" fill="white" stroke="#4f9eff" stroke-width="1.2" stroke-linejoin="round"/>
+  </svg>
+</div>
+<div id="cur-ring"></div>
+
+<!-- DYNAMIC ISLAND -->
+<div id="di">
+  <div class="di-r1">
+    <div class="di-pill"></div>
+    <span class="di-label">shotby.nhn</span>
+    <div class="di-live"><div class="di-dot"></div>Actif</div>
+  </div>
+  <div class="di-more">
+    <div class="di-info"><span>Appareil</span><span>Canon EOS R7</span></div>
+    <div class="di-info"><span>Optiques</span><span>Sigma 150-600mm · 18-300mm</span></div>
+    <div class="di-info"><span>Spécialités</span><span>Auto · Moto · Aviation</span></div>
+    <div class="di-info"><span>Basé à</span><span>Metz, Grand Est</span></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#about" class="on" data-i18n="nav_about">Profil</a>
+  <a href="#collabs" data-i18n="nav_collabs">Collabs</a>
+  <a href="#gallery" data-i18n="nav_gallery">Galerie</a>
+  <a href="#tarifs" data-i18n="nav_tarifs">Tarifs</a>
+  <a href="#contact" data-i18n="nav_contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="h-bg"></div>
+  <div class="h-grid"></div>
+  <div class="h-content">
+    <p class="h-brand">shotby.nhn</p>
+    <div class="h-tag"><div class="h-tag-dot"></div><span data-i18n="hero_tag">Photographe — Metz, Grand Est</span></div>
+    <h1 class="h-name">NOHAN<br><em>PHOTO</em><br>GRAPHIE</h1>
+    <p class="h-tagline" data-i18n="hero_sub">Là où les machines prennent vie.<br>Automobile, moto, aviation — capturés depuis Metz.</p>
+    <div class="h-ctas">
+      <a href="#gallery" class="btn-fill" data-i18n="btn_gallery">Voir la galerie →</a>
+      <a href="#contact" class="btn-ghost" data-i18n="btn_contact">Me contacter</a>
+    </div>
+  </div>
+  <div class="h-scroll"><div class="scroll-bar"></div><span>scroll</span></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <p class="s-eyebrow">À propos</p>
+    <h2 class="s-title" data-i18n="about_title">Qui suis-je</h2>
+    <div class="about-layout">
+      <div class="about-card">
+        <div class="avatar-row">
+          <div class="avatar">N</div>
+          <div class="avatar-name">
+            <h3>Nohan</h3>
+            <p>Photographe passionné · Metz</p>
+          </div>
+        </div>
+        <p class="about-bio">Je suis <strong>passionné de machines</strong> depuis tout petit — avions, voitures, motos. C'est ma fascination pour l'aéronautique qui m'a poussé à acheter mon premier appareil : je voulais <strong>figer ces géants dans les airs</strong>, capturer leur puissance à travers un objectif.<br><br>Depuis, j'ai élargi mon terrain de jeu à l'automobile et à la moto. Je shoote ce qui me fait vibrer, principalement <strong>autour de Metz et du Grand Est</strong>. J'ai déjà réalisé plusieurs shootings pour des particuliers et de l'événementiel, et je cherche à développer mon activité.</p>
+        <div class="gear-block">
+          <h4>Mon matériel</h4>
+          <div class="gear-list">
+            <div class="gear-item"><div class="gear-dot"></div>Canon EOS R7 — boîtier principal</div>
+            <div class="gear-item"><div class="gear-dot"></div>Sigma 150-600mm Contemporary — aviation & action</div>
+            <div class="gear-item"><div class="gear-dot"></div>Sigma 18-300mm — polyvalence au quotidien</div>
+            <div class="gear-item"><div class="gear-dot"></div>Canon 18-55mm — reportage & proximité</div>
+          </div>
+        </div>
+        <div class="socials">
+          <a href="https://www.instagram.com/shotby.nhn?igsh=MW45b2lmemtjbmtjMA%3D%3D&utm_source=qr" target="_blank" class="soc-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+            @shotby.nhn
+          </a>
+          <a href="https://www.tiktok.com/@nhn.photographie?_r=1&_t=ZN-96p19QV5oT0" target="_blank" class="soc-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.19 8.19 0 0 0 4.79 1.52V6.75a4.85 4.85 0 0 1-1.02-.06z"/></svg>
+            TikTok
+          </a>
+        </div>
+      </div>
+      <div class="about-right">
+        <div class="stat-big">
+          <div class="stat-item"><div class="stat-n" data-t="16">0<span>+</span></div><div class="stat-l">Collaborations</div></div>
+          <div class="stat-item"><div class="stat-n" data-t="3">0</div><div class="stat-l">Disciplines</div></div>
+          <div class="stat-item"><div class="stat-n" data-t="3">0</div><div class="stat-l">Meetings aériens</div></div>
+          <div class="stat-item"><div class="stat-n" data-t="5">0</div><div class="stat-l">Événements</div></div>
+        </div>
+        <div class="origin-card">
+          <h4>L'origine</h4>
+          <p>C'est devant un <strong>meeting aérien</strong> que tout a commencé. Voir ces appareils fendre le ciel, entendre le bruit des réacteurs — je voulais <strong>garder ça pour toujours</strong>. Le Canon R7 a été mon premier investissement sérieux. L'aviation reste ma première passion, tout le reste est venu naturellement.</p>
+        </div>
+        <div class="location-card">
+          <div class="loc-icon">📍</div>
+          <div class="loc-text"><p>Basé à</p><strong>Metz · Grand Est · France</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DISCIPLINES -->
+<section id="disciplines">
+  <div class="wrap">
+    <p class="s-eyebrow">Disciplines</p>
+    <h2 class="s-title" data-i18n="disc_title">Ce que<br>je shoote</h2>
+    <div class="disc-grid">
+      <div class="disc-card">
+        <span class="disc-icon">🚗</span>
+        <h3>Automobile</h3>
+        <p>Berlines sportives, supercars, voitures de collection — je cherche l'angle qui révèle le caractère du véhicule, en extérieur ou sur route.</p>
+        <span class="disc-tag">Shooting particulier · Statique · Rolling</span>
+      </div>
+      <div class="disc-card">
+        <span class="disc-icon">🏍️</span>
+        <h3>Moto</h3>
+        <p>Circuit, route, statique — la moto est pure ligne et émotion. Je m'attache à rendre la puissance et l'élégance de chaque deux-roues.</p>
+        <span class="disc-tag">Sportives · Naked · Customs · Enduro</span>
+      </div>
+      <div class="disc-card">
+        <span class="disc-icon">✈️</span>
+        <h3>Aviation</h3>
+        <p>Ma première passion. Du planeur au jet militaire, meetings aériens, planespotting en France et à l'étranger. Sigma 150-600mm au poing.</p>
+        <span class="disc-tag">Meetings · Spotting · Airshows</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLABS -->
+<section id="collabs">
+  <div class="wrap">
+    <div class="collabs-header">
+      <div>
+        <p class="s-eyebrow">Collaborations</p>
+        <h2 class="s-title" data-i18n="collab_title">Ils m'ont<br>fait confiance</h2>
+      </div>
+      <p class="collabs-hint">← Glisse pour explorer →</p>
+    </div>
+  </div>
+  <div class="carousel-outer">
+    <div class="carousel-track-wrap" id="ctwrap">
+      <div class="carousel-track" id="ctrack">
+        <div class="cc" data-cat="moto" data-key="mrt_by_tom" data-init="MT" data-desc="Shooting 50cc"><div class="cc-avatar">MT</div><div class="cc-handle">@mrt_by_tom</div><div class="cc-desc">Shooting 50cc</div><div class="cc-cat">Moto</div><a href="https://instagram.com/mrt_by_tom" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="moto" data-key="tom_fsa" data-init="TF" data-desc="Shooting YZ250 + Peugeot 106"><div class="cc-avatar">TF</div><div class="cc-handle">@tom_fsa</div><div class="cc-desc">YZ250 · Peugeot 106</div><div class="cc-cat">Moto · Auto</div><a href="https://instagram.com/tom_fsa" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="moto" data-key="ms_57kk" data-init="MS" data-desc="Shooting 150 YZF"><div class="cc-avatar">MS</div><div class="cc-handle">@ms.57kk</div><div class="cc-desc">Shooting 150 YZF</div><div class="cc-cat">Moto</div><a href="https://instagram.com/ms.57kk" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="event" data-key="pompiers_boulay" data-init="PB" data-desc="Cérémonie libération Mommerstroff · Sainte-Barbe"><div class="cc-avatar">PB</div><div class="cc-handle">@pompiers_boulay</div><div class="cc-desc">Libération Mommerstroff · Sainte-Barbe</div><div class="cc-cat">Événementiel</div><a href="https://instagram.com/pompiers_boulay" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="event" data-key="sdis57" data-init="SD" data-desc="Passage de commandement"><div class="cc-avatar">SD</div><div class="cc-handle">@sdis57</div><div class="cc-desc">Passage de commandement</div><div class="cc-cat">Événementiel</div><a href="https://instagram.com/sdis57" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="moto" data-key="axl57k" data-init="AX" data-desc="Shooting Derbi"><div class="cc-avatar">AX</div><div class="cc-handle">@axl57k</div><div class="cc-desc">Shooting Derbi</div><div class="cc-cat">Moto</div><a href="https://instagram.com/axl57k" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="moto" data-key="dino_5778" data-init="DN" data-desc="Shooting Booster"><div class="cc-avatar">DN</div><div class="cc-handle">@dino_5778</div><div class="cc-desc">Shooting Booster</div><div class="cc-cat">Moto</div><a href="https://instagram.com/dino_5778" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="moto" data-key="gregfescia" data-init="GF" data-desc="Shooting KTM Superduke 1390"><div class="cc-avatar">GF</div><div class="cc-handle">@gregfescia</div><div class="cc-desc">KTM Superduke 1390</div><div class="cc-cat">Moto</div><a href="https://instagram.com/gregfescia" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="moto" data-key="motocross" data-init="MX" data-desc="Shooting session enduro"><div class="cc-avatar">MX</div><div class="cc-handle">Groupe Motocross</div><div class="cc-desc">Session enduro</div><div class="cc-cat">Enduro</div><a href="#gallery" class="cc-btn">Voir la galerie →</a></div>
+        <div class="cc" data-cat="nature" data-key="zoo_amneville" data-init="ZA" data-desc="Shooting animalier"><div class="cc-avatar">ZA</div><div class="cc-handle">Zoo d'Amnéville</div><div class="cc-desc">Shooting animalier</div><div class="cc-cat">Nature</div><a href="https://instagram.com/zoo_amneville" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="nature" data-key="parc_ornitho" data-init="PO" data-desc="Shooting oiseaux"><div class="cc-avatar">PO</div><div class="cc-handle">Parc Ornithologique</div><div class="cc-desc">Shooting oiseaux</div><div class="cc-cat">Ornithologie</div><a href="#gallery" class="cc-btn">Voir la galerie →</a></div>
+        <div class="cc" data-cat="spot" data-key="luxairport" data-init="LA" data-desc="Planespotting Luxembourg"><div class="cc-avatar">LA</div><div class="cc-handle">@luxairport</div><div class="cc-desc">Planespotting Luxembourg</div><div class="cc-cat">Spotting</div><a href="https://instagram.com/luxairport" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="spot" data-key="cdgairport" data-init="CG" data-desc="Planespotting Paris-CDG"><div class="cc-avatar">CG</div><div class="cc-handle">@cdgairport</div><div class="cc-desc">Planespotting Paris-CDG</div><div class="cc-cat">Spotting</div><a href="https://instagram.com/cdgairport" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="spot" data-key="mallorcaairport" data-init="MA" data-desc="Planespotting Majorque"><div class="cc-avatar">MA</div><div class="cc-handle">@mallorcaairport</div><div class="cc-desc">Planespotting Majorque</div><div class="cc-cat">Spotting</div><a href="https://instagram.com/mallorcaairport" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="avion" data-key="chambleyplanetair" data-init="CP" data-desc="Meeting Chambley 2024"><div class="cc-avatar">CP</div><div class="cc-handle">@chambleyplanetair</div><div class="cc-desc">Meeting de Chambley 2024</div><div class="cc-cat">Meeting aérien</div><a href="https://instagram.com/chambleyplanetair" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <div class="cc" data-cat="avion" data-key="salondubourget" data-init="SB" data-desc="Salon du Bourget 2025"><div class="cc-avatar">SB</div><div class="cc-handle">@salondubourget</div><div class="cc-desc">Salon du Bourget 2025</div><div class="cc-cat">Aviation</div><a href="https://instagram.com/salondubourget" target="_blank" class="cc-btn">Voir le profil →</a></div>
+        <!-- Clone pour boucle infinie — JS duplique automatiquement -->
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="collabs-count">
+      <div class="cnt-item"><div class="cnt-n">16</div><div class="cnt-l">Collaborations</div></div>
+      <div class="cnt-item"><div class="cnt-n">5</div><div class="cnt-l">Événements</div></div>
+      <div class="cnt-item"><div class="cnt-n">3</div><div class="cnt-l">Meetings aériens</div></div>
+      <div class="cnt-item"><div class="cnt-n">3</div><div class="cnt-l">Aéroports</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <p class="s-eyebrow">Galerie</p>
+    <h2 class="s-title" data-i18n="gallery_title">Quelques<br>clichés</h2>
+    <p style="color:var(--muted);font-size:14px;margin-top:12px;max-width:420px;line-height:1.7;opacity:0;transition:opacity .6s .2s" class="reveal-sub">Automobile, moto, aviation et événementiel — un aperçu de mon travail depuis Metz et le Grand Est.</p>
+        <div class="filter-row" id="frw">
+      <button class="fb on" data-f="all">Tout</button>
+      <button class="fb" data-f="auto">Auto</button>
+      <button class="fb" data-f="moto">Moto</button>
+      <button class="fb" data-f="event">Événement</button>
+      <button class="fb" data-f="aviation">Aviation</button>
+      <button class="fb" data-f="nature">Nature</button>
+    </div>
+    <div class="grid" id="ggrid">
+
+      <div class="gi" data-c="aviation" data-t="Spotting" data-s="Sigma 150-600mm"><span class="gi-badge">Aviation</span><img src="IMG_0116.jpg" alt="Spotting" loading="lazy"><div class="gi-ov"><h3>Spotting</h3><p>Sigma 150-600mm</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Planespotting" data-s="Sigma 150-600mm"><span class="gi-badge">Aviation</span><img src="IMG_0002.jpg" alt="Planespotting" loading="lazy"><div class="gi-ov"><h3>Planespotting</h3><p>Sigma 150-600mm</p></div></div>
+
+      <div class="gi" data-c="moto" data-t="YZF 150 — @ms.57kk" data-s="Shooting particulier"><span class="gi-badge">Moto</span><img src="yzf.jpg" alt="YZF 150"><div class="gi-ov"><h3>YZF 150</h3><p>@ms.57kk · Shooting particulier</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Luxembourg Airport" data-s="@luxairport"><span class="gi-badge">Aviation</span><img src="IMG_0035.jpg" alt="Luxembourg Airport" loading="lazy"><div class="gi-ov"><h3>Luxembourg Airport</h3><p>@luxairport</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Passage bas" data-s="Meeting aérien"><span class="gi-badge">Aviation</span><img src="IMG_0152.jpg" alt="Passage bas" loading="lazy"><div class="gi-ov"><h3>Passage bas</h3><p>Meeting aérien</p></div></div>
+
+      <div class="gi" data-c="event" data-t="Passage de commandement" data-s="@sdis57 · SDIS 57"><span class="gi-badge">Événement</span><img src="passcom.jpg" alt="Passage de commandement"><div class="gi-ov"><h3>Passage de commandement</h3><p>@sdis57 · SDIS 57</p></div></div>
+
+      <div class="gi" data-c="moto" data-t="150cc — @ms.57kk" data-s="Shooting particulier"><span class="gi-badge">Moto</span><img src="moto.jpg" alt="150cc"><div class="gi-ov"><h3>150cc</h3><p>@ms.57kk · Shooting particulier</p></div></div>
+
+      <div class="gi" data-c="auto" data-t="Peugeot 106 — @tom_fsa" data-s="Shooting particulier · Metz"><span class="gi-badge">Auto</span><img src="106.jpg" alt="Peugeot 106"><div class="gi-ov"><h3>Peugeot 106</h3><p>@tom_fsa · Shooting Metz</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Décollage" data-s="Grand Est"><span class="gi-badge">Aviation</span><img src="IMG_0114.jpg" alt="Décollage" loading="lazy"><div class="gi-ov"><h3>Décollage</h3><p>Grand Est</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Salon du Bourget" data-s="2025"><span class="gi-badge">Aviation</span><img src="IMG_0513-Edit.jpg" alt="Salon du Bourget" loading="lazy"><div class="gi-ov"><h3>Salon du Bourget</h3><p>2025</p></div></div>
+
+      <div class="gi" data-c="nature" data-t="Moineau" data-s="Parc ornithologique"><span class="gi-badge">Nature</span><img src="oiseau.jpg" alt="Moineau"><div class="gi-ov"><h3>Moineau</h3><p>Parc ornithologique</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Finale" data-s="Lorraine Airport"><span class="gi-badge">Aviation</span><img src="IMG_0150.jpg" alt="Finale" loading="lazy"><div class="gi-ov"><h3>Finale</h3><p>Lorraine Airport</p></div></div>
+
+      <div class="gi" data-c="moto" data-t="YZ 250 — @tom_fsa" data-s="Shooting particulier"><span class="gi-badge">Moto</span><img src="250.jpg" alt="Yamaha YZ250"><div class="gi-ov"><h3>Yamaha YZ 250</h3><p>@tom_fsa · Shooting particulier</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="En vol" data-s="Sigma 150-600mm"><span class="gi-badge">Aviation</span><img src="IMG_0045.jpg" alt="En vol" loading="lazy"><div class="gi-ov"><h3>En vol</h3><p>Sigma 150-600mm</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Airshow" data-s="Sigma 150-600mm"><span class="gi-badge">Aviation</span><img src="IMG_0626.jpg" alt="Airshow" loading="lazy"><div class="gi-ov"><h3>Airshow</h3><p>Sigma 150-600mm</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Approach" data-s="Lorraine Airport"><span class="gi-badge">Aviation</span><img src="IMG_0023-Edit.jpg" alt="Approach" loading="lazy"><div class="gi-ov"><h3>Approach</h3><p>Lorraine Airport</p></div></div>
+
+      <div class="gi" data-c="moto" data-t="Supermotard circuit" data-s="Circuit · Team Mixer Racing"><span class="gi-badge">Moto</span><img src="circuit.jpg" alt="Supermotard circuit"><div class="gi-ov"><h3>Supermotard en vol</h3><p>Circuit · Team Mixer Racing</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Sur le tarmac" data-s="Planespotting"><span class="gi-badge">Aviation</span><img src="IMG_0131.jpg" alt="Sur le tarmac" loading="lazy"><div class="gi-ov"><h3>Sur le tarmac</h3><p>Planespotting</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="CDG Spotting" data-s="Paris-CDG"><span class="gi-badge">Aviation</span><img src="IMG_0668.jpg" alt="CDG Spotting" loading="lazy"><div class="gi-ov"><h3>CDG Spotting</h3><p>Paris-CDG</p></div></div>
+
+      <div class="gi" data-c="event" data-t="Libération Mommerstroff" data-s="@pompiers_boulay · Cérémonie"><span class="gi-badge">Événement</span><img src="mommer.jpg" alt="Cérémonie libération"><div class="gi-ov"><h3>Libération Mommerstroff</h3><p>@pompiers_boulay · Cérémonie</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Voltige" data-s="Chambley 2024"><span class="gi-badge">Aviation</span><img src="IMG_0226.jpg" alt="Voltige" loading="lazy"><div class="gi-ov"><h3>Voltige</h3><p>Chambley 2024</p></div></div>
+
+      <div class="gi" data-c="event" data-t="Sainte-Barbe" data-s="@pompiers_boulay · Cérémonie"><span class="gi-badge">Événement</span><img src="stbarbe.jpg" alt="Sainte-Barbe pompiers"><div class="gi-ov"><h3>Sainte-Barbe</h3><p>@pompiers_boulay · Cérémonie</p></div></div>
+
+      <div class="gi" data-c="event" data-t="Commémoration" data-s="Mommerstroff · Libération"><span class="gi-badge">Événement</span><img src="us.jpg" alt="Commémoration"><div class="gi-ov"><h3>Commémoration</h3><p>Mommerstroff · Libération</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Jet militaire" data-s="Bourget 2025"><span class="gi-badge">Aviation</span><img src="IMG_0566.jpg" alt="Jet militaire" loading="lazy"><div class="gi-ov"><h3>Jet militaire</h3><p>Bourget 2025</p></div></div>
+
+      <div class="gi" data-c="auto" data-t="Ford Mustang" data-s="Shooting particulier · @tom_fsa"><span class="gi-badge">Auto</span><img src="mustang.jpg" alt="Ford Mustang rouge"><div class="gi-ov"><h3>Ford Mustang</h3><p>Shooting particulier · @tom_fsa</p></div></div>
+
+      <div class="gi" data-c="moto" data-t="Enduro KTM" data-s="Session cross · Moselle"><span class="gi-badge">Moto</span><img src="cross.jpg" alt="Enduro KTM"><div class="gi-ov"><h3>Enduro KTM</h3><p>Session cross · Moselle</p></div></div>
+
+      <div class="gi" data-c="aviation" data-t="Meeting Chambley" data-s="2024"><span class="gi-badge">Aviation</span><img src="IMG_0223.jpg" alt="Meeting Chambley" loading="lazy"><div class="gi-ov"><h3>Meeting Chambley</h3><p>2024</p></div></div>
+    
+    </div>
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section id="tarifs">
+  <div class="wrap">
+    <p class="s-eyebrow">Tarifs</p>
+    <h2 class="s-title">Envie d'un<br>shooting ?</h2>
+    <p class="tarifs-intro">Des tarifs accessibles pour des shootings de qualité. Chaque session est unique — contacte-moi pour un devis personnalisé selon ton projet.</p>
+    <div class="tarifs-grid">
+      <div class="tarif-card">
+        <span class="tarif-icon">📸</span>
+        <h3>Shooting Simple</h3>
+        <div class="tarif-price">15<span>€</span></div>
+        <div class="tarif-note">Un véhicule · Un lieu · Une session</div>
+        <ul class="tarif-list">
+          <li>Shooting d'un seul véhicule</li>
+          <li>Sélection des meilleures photos</li>
+          <li>Livraison en haute résolution</li>
+          <li>Watermark shotby.nhn</li>
+        </ul>
+        <a href="#contact" class="tarif-cta">Réserver →</a>
+      </div>
+      <div class="tarif-card featured">
+        <div class="tarif-badge">Le plus demandé</div>
+        <span class="tarif-icon">🎯</span>
+        <h3>Shooting Complet</h3>
+        <div class="tarif-price">30<span>€</span></div>
+        <div class="tarif-note">Plusieurs véhicules · Sans watermark</div>
+        <ul class="tarif-list">
+          <li>Plusieurs véhicules ou sujets</li>
+          <li>Plus de photos, plus d'angles</li>
+          <li>Livraison sans watermark</li>
+          <li>Retouches soignées incluses</li>
+          <li>Idéal pour partager sur les réseaux</li>
+        </ul>
+        <a href="#contact" class="tarif-cta">Réserver →</a>
+      </div>
+      <div class="tarif-card">
+        <span class="tarif-icon">🏆</span>
+        <h3>Événementiel</h3>
+        <div class="tarif-price" style="font-size:32px">Devis</div>
+        <div class="tarif-note">Cérémonies · Meetings · Events</div>
+        <ul class="tarif-list">
+          <li>Couverture complète d'événement</li>
+          <li>Cérémonies, meetings aériens, rassemblements</li>
+          <li>Livraison adaptée au volume</li>
+          <li>Déplacement possible Grand Est</li>
+          <li>Tarif selon durée et complexité</li>
+        </ul>
+        <a href="#contact" class="tarif-cta">Me contacter →</a>
+      </div>
+    </div>
+    <div class="tarifs-note">
+      💡 <strong>Accessibles avant tout</strong> — je débute mon activité et je veux avant tout constituer un beau portfolio et rencontrer des passionnés comme moi. T'as un projet sympa mais le budget est serré ? Parles-en moi, on s'arrange.
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <p class="s-eyebrow">Contact</p>
+    <h2 class="s-title" data-i18n="contact_title">Travaillons<br>ensemble</h2>
+    <div class="contact-wrap">
+      <div class="dispo-badge"><div class="dispo-dot"></div><span data-i18n="dispo">Disponible pour des shootings</span></div>
+      <p class="c-intro"><span data-i18n="contact_intro">Tu as un véhicule à immortaliser, un événement à couvrir ou juste une idée ? Écris-moi, je réponds vite.</span></p>
+
+      <div class="c-cta-wrap">
+        <a href="https://www.instagram.com/shotby.nhn?igsh=MW45b2lmemtjbmtjMA%3D%3D&utm_source=qr" target="_blank" class="btn-fill" style="width:100%;justify-content:center;font-size:14px;padding:16px;border-radius:16px;text-decoration:none">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>
+          Contacte-moi sur Instagram
+        </a>
+        <a href="https://www.tiktok.com/@nhn.photographie?_r=1&_t=ZN-96p19QV5oT0" target="_blank" class="btn-ghost" style="width:100%;justify-content:center;font-size:14px;padding:16px;border-radius:16px;text-decoration:none;margin-top:10px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.19 8.19 0 0 0 4.79 1.52V6.75a4.85 4.85 0 0 1-1.02-.06z"/></svg>
+          Ou sur TikTok
+        </a>
+      </div>
+
+      <div class="c-divider">retrouve-moi aussi sur</div>
+      <div class="c-links">
+        <a href="mailto:nohanphotographie@gmail.com" class="c-link">
+          <div class="c-ico" style="background:rgba(79,158,255,.1)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.7" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg></div>
+          <div class="c-left"><small>Email</small><span>nohanphotographie@gmail.com</span></div>
+          <span class="c-arr">→</span>
+        </a>
+        <a href="https://www.instagram.com/shotby.nhn?igsh=MW45b2lmemtjbmtjMA%3D%3D&utm_source=qr" target="_blank" class="c-link">
+          <div class="c-ico" style="background:rgba(200,100,200,.1)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c864c8" stroke-width="1.7" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="#c864c8"/></svg></div>
+          <div class="c-left"><small>Instagram</small><span>@shotby.nhn</span></div>
+          <span class="c-arr">→</span>
+        </a>
+        <a href="https://www.tiktok.com/@nhn.photographie?_r=1&_t=ZN-96p19QV5oT0" target="_blank" class="c-link">
+          <div class="c-ico" style="background:rgba(255,255,255,.06)"><svg width="16" height="16" viewBox="0 0 24 24" fill="rgba(236,234,230,.7)"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.19 8.19 0 0 0 4.79 1.52V6.75a4.85 4.85 0 0 1-1.02-.06z"/></svg></div>
+          <div class="c-left"><small>TikTok</small><span>@shotby.nhn</span></div>
+          <span class="c-arr">→</span>
+        </a>
+      </div>
+      <p style="font-size:12px;color:var(--dim);line-height:1.6;margin-top:20px">📍 Basé à <strong style="color:var(--muted);font-weight:400">Metz, Grand Est</strong> — déplacement possible selon le projet.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lb">
+  <div class="lb-bg" id="lbbg"></div>
+  <div class="lb-box">
+    <div class="lb-bar" id="lbbar">📷 Nohan Photographie</div>
+    <img id="lbimg" src="" alt="">
+    <div class="lb-x" id="lbx">✕</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2024 Nohan Photographie · Metz, Grand Est</p>
+  <p class="f-seo">Photographe automobile · moto · aviation · Moselle · Grand Est</p>
+  <div class="f-socials">
+    <a href="https://www.instagram.com/shotby.nhn?igsh=MW45b2lmemtjbmtjMA%3D%3D&utm_source=qr" target="_blank">Instagram</a>
+    <a href="https://www.tiktok.com/@nhn.photographie?_r=1&_t=ZN-96p19QV5oT0" target="_blank">TikTok</a>
+  </div>
+</footer>
+
+<script>
+// ── LOADER ──
+window.addEventListener('load', () => {
+  document.getElementById('ldf').style.width = '100%';
+  setTimeout(() => document.getElementById('loader').classList.add('out'), 1500);
+  setTimeout(() => document.getElementById('loader').style.display = 'none', 2200);
+});
+
+// ── CURSOR ──
+const cur = document.getElementById('cur'), ring = document.getElementById('cur-ring');
+let mx=0,my=0,rx=0,ry=0;
+if(window.matchMedia('(pointer:fine)').matches){
+  document.addEventListener('mousemove', e=>{
+    mx=e.clientX; my=e.clientY;
+    cur.style.left=mx+'px'; cur.style.top=my+'px';
+  });
+  (function animR(){
+    rx+=(mx-rx)*.11; ry+=(my-ry)*.11;
+    ring.style.left=rx+'px'; ring.style.top=ry+'px';
+    requestAnimationFrame(animR);
+  })();
+  document.querySelectorAll('a,button,.gi,.disc-card,.c-link,.soc-btn,.cc,.tarif-card').forEach(el=>{
+    el.addEventListener('mouseenter',()=>document.body.classList.add('cx'));
+    el.addEventListener('mouseleave',()=>document.body.classList.remove('cx'));
+  });
+}
+
+// ── DYNAMIC ISLAND ──
+const di = document.getElementById('di');
+di.addEventListener('click', () => di.classList.toggle('exp'));
+document.addEventListener('click', e => { if (!di.contains(e.target)) di.classList.remove('exp'); });
+
+// ── SCROLL REVEAL ──
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('v'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.s-eyebrow,.s-title,.about-card,.about-right,.disc-card,.gi,.contact-wrap,.filter-row,.tarif-card,.tarifs-intro,.tarifs-note,.reveal-sub').forEach(el => obs.observe(el));
+document.querySelectorAll('.gi').forEach((el,i)=>el.style.transitionDelay=(i*.06)+'s');
+document.querySelectorAll('.disc-card').forEach((el,i)=>el.style.transitionDelay=(i*.1)+'s');
+document.querySelectorAll('.tarif-card').forEach((el,i)=>el.style.transitionDelay=(i*.12)+'s');
+// Reveal sub text
+const subObs = new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.style.opacity='1'})},{threshold:.1});
+document.querySelectorAll('.reveal-sub').forEach(el=>subObs.observe(el));
+
+// ── COUNTERS ──
+function count(el, target) {
+  let c=0; const step=target/60;
+  const t=setInterval(()=>{c=Math.min(c+step,target);el.childNodes[0].nodeValue=Math.floor(c);if(c>=target)clearInterval(t)},18);
+}
+const cobs = new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.stat-n').forEach(el=>count(el,+el.dataset.t));cobs.disconnect()}})},{threshold:.5});
+const sg = document.querySelector('.stat-big'); if(sg) cobs.observe(sg);
+
+// ── GALLERY FILTER ──
+document.querySelectorAll('.fb').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.fb').forEach(b=>b.classList.remove('on'));
+    btn.classList.add('on');
+    const f=btn.dataset.f;
+    document.querySelectorAll('.gi').forEach((item,i)=>{
+      const show=f==='all'||item.dataset.c===f;
+      item.style.opacity='0'; item.style.transform='scale(.95)';
+      setTimeout(()=>{
+        item.style.display=show?'':'none';
+        if(show) setTimeout(()=>{item.style.opacity='1';item.style.transform='none'},i*40);
+      },180);
+    });
+  });
+});
+
+// ── LIGHTBOX ──
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbbar=document.getElementById('lbbar');
+document.querySelectorAll('.gi').forEach(item=>{
+  item.addEventListener('click',()=>{
+    lbimg.src=item.querySelector('img').src.replace('w=900','w=1600');
+    lbbar.textContent='📷 '+item.dataset.t+' — '+item.dataset.s;
+    lb.classList.add('open'); document.body.style.overflow='hidden';
+  });
+});
+function closeLB(){lb.classList.remove('open');document.body.style.overflow='';}
+document.getElementById('lbx').addEventListener('click',closeLB);
+document.getElementById('lbbg').addEventListener('click',closeLB);
+
+// ── CAROUSEL ──
+(function(){
+  const wrap=document.getElementById('ctwrap'), track=document.getElementById('ctrack');
+  if(!wrap||!track) return;
+  // Clone les cartes pour boucle infinie
+  track.innerHTML += track.innerHTML;
+  let isDrag=false,startX=0,startOff=0,offset=0,speed=0.7;
+  track.style.willChange='transform';
+  (function loop(){
+    if(!isDrag) offset+=speed;
+    const hw=track.scrollWidth/2;
+    if(offset>=hw) offset-=hw;
+    track.style.transform=`translateX(${-offset}px)`;
+    requestAnimationFrame(loop);
+  })();
+  wrap.addEventListener('mouseenter',()=>speed=0);
+  wrap.addEventListener('mouseleave',()=>{if(!isDrag)speed=0.7});
+  wrap.addEventListener('mousedown',e=>{isDrag=true;wrap.classList.add('dragging');startX=e.pageX;startOff=offset;speed=0;e.preventDefault();});
+  document.addEventListener('mousemove',e=>{
+    if(!isDrag) return;
+    let n=startOff-(e.pageX-startX);
+    const hw=track.scrollWidth/2;
+    if(n<0)n+=hw; if(n>=hw)n-=hw;
+    offset=n;
+  });
+  document.addEventListener('mouseup',()=>{if(!isDrag)return;isDrag=false;wrap.classList.remove('dragging');speed=0.7;});
+  wrap.addEventListener('touchstart',e=>{startX=e.touches[0].pageX;startOff=offset;speed=0;},{passive:true});
+  wrap.addEventListener('touchmove',e=>{
+    let n=startOff-(e.touches[0].pageX-startX);
+    const hw=track.scrollWidth/2;
+    if(n<0)n+=hw; if(n>=hw)n-=hw;
+    offset=n;
+  },{passive:true});
+  wrap.addEventListener('touchend',()=>speed=0.7);
+})();
+
+// ── PAS DE FORMULAIRE ──
+
+
+// ── LANGUE ──
+const translations = {
+  fr: {
+    hero_tag: 'Photographe — Metz, Grand Est',
+    hero_sub: 'Là où les machines prennent vie.<br>Automobile, moto, aviation — capturés depuis Metz.',
+    btn_gallery: 'Voir la galerie →', btn_contact: 'Me contacter',
+    nav_about: 'Profil', nav_collabs: 'Collabs', nav_gallery: 'Galerie', nav_tarifs: 'Tarifs', nav_contact: 'Contact',
+    about_title: 'Qui suis-je', disc_title: 'Ce que<br>je shoote',
+    collab_title: "Ils m'ont<br>fait confiance", gallery_title: 'Quelques<br>clichés',
+    contact_title: 'Travaillons<br>ensemble',
+    dispo: 'Disponible pour des shootings',
+    contact_intro: "Tu as un véhicule à immortaliser, un événement à couvrir ou juste une idée ? Écris-moi, je réponds vite.",
+    flag: '🇫🇷', name: 'FR'
+  },
+  en: {
+    hero_tag: 'Photographer — Metz, Grand Est',
+    hero_sub: 'Where machines come to life.<br>Automotive, motorcycle, aviation — shot from Metz.',
+    btn_gallery: 'View gallery →', btn_contact: 'Contact me',
+    nav_about: 'Profile', nav_collabs: 'Collabs', nav_gallery: 'Gallery', nav_tarifs: 'Pricing', nav_contact: 'Contact',
+    about_title: 'About me', disc_title: 'What I<br>shoot',
+    collab_title: 'They trusted<br>me', gallery_title: 'Some<br>shots',
+    contact_title: "Let's work<br>together",
+    dispo: 'Available for shootings',
+    contact_intro: "Got a vehicle to immortalize, an event to cover or just an idea? Write to me, I reply fast.",
+    flag: '🇬🇧', name: 'EN'
+  },
+  de: {
+    hero_tag: 'Fotograf — Metz, Grand Est',
+    hero_sub: 'Wo Maschinen zum Leben erwachen.<br>Auto, Motorrad, Luftfahrt — aufgenommen in Metz.',
+    btn_gallery: 'Galerie ansehen →', btn_contact: 'Kontakt',
+    nav_about: 'Profil', nav_collabs: 'Kollabs', nav_gallery: 'Galerie', nav_tarifs: 'Preise', nav_contact: 'Kontakt',
+    about_title: 'Über mich', disc_title: 'Was ich<br>fotografiere',
+    collab_title: 'Sie haben mir<br>vertraut', gallery_title: 'Einige<br>Aufnahmen',
+    contact_title: 'Lass uns<br>zusammenarbeiten',
+    dispo: 'Verfügbar für Shootings',
+    contact_intro: "Hast du ein Fahrzeug zum Fotografieren, ein Event zu dokumentieren oder eine Idee? Schreib mir, ich antworte schnell.",
+    flag: '🇩🇪', name: 'DE'
+  },
+  lu: {
+    hero_tag: 'Fotograf — Metz, Grand Est',
+    hero_sub: 'Wou Maschinnen liewendeg ginn.<br>Auto, Moto, Luftfahrt — opgeholl vun Metz.',
+    btn_gallery: 'Galerie kucken →', btn_contact: 'Kontakt',
+    nav_about: 'Profil', nav_collabs: 'Zesummenaarbecht', nav_gallery: 'Galerie', nav_tarifs: 'Präisser', nav_contact: 'Kontakt',
+    about_title: 'Wien ech sinn', disc_title: 'Wat ech<br>fotograféieren',
+    collab_title: 'Si hunn mir<br>vertraut', gallery_title: 'E puer<br>Fotoen',
+    contact_title: 'Loosst eis<br>zesummeschaffen',
+    dispo: 'Disponibel fir Shootings',
+    contact_intro: "Hues du e Gefier fir ze fotograféieren, en Event oder eng Iddi? Schreif mer, ech äntwere séier.",
+    flag: '🇱🇺', name: 'LU'
+  }
+};
+
+let currentLang = 'fr';
+
+function setLang(lang) {
+  currentLang = lang;
+  const t = translations[lang];
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    if (t[key] !== undefined) el.innerHTML = t[key];
+  });
+  document.getElementById('lang-flag').textContent = t.flag;
+  document.getElementById('lang-name').textContent = t.name;
+  document.querySelectorAll('.lang-opt').forEach(o => o.classList.remove('active'));
+  document.querySelector(`.lang-opt[onclick="setLang('${lang}')"]`).classList.add('active');
+  document.getElementById('lang-menu').classList.remove('open');
+  document.documentElement.lang = lang;
+}
+
+function toggleLang() {
+  document.getElementById('lang-menu').classList.toggle('open');
+}
+document.addEventListener('click', e => {
+  const menu = document.getElementById('lang-menu');
+  const btn = document.getElementById('lang-btn');
+  if (!menu.contains(e.target) && !btn.contains(e.target)) menu.classList.remove('open');
+});
+
+// ── ESCAPE global ──
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { closeLB(); }
+});
+
+// ── NAV ACTIVE ──
+window.addEventListener('scroll', () => {
+  const secs=['about','disciplines','collabs','gallery','tarifs','contact'];
+  const links=document.querySelectorAll('nav a');
+  secs.forEach((id,i)=>{
+    const s=document.getElementById(id); if(!s) return;
+    const r=s.getBoundingClientRect();
+    if(r.top<=200&&r.bottom>200){links.forEach(l=>l.classList.remove('on'));if(links[i])links[i].classList.add('on');}
+  });
+});
+</script>
+</body>
+</html>
