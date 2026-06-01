@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23050507'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial Black,sans-serif' font-weight='900' font-size='20' fill='%234f9eff'>N</text></svg>">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nohan Photographie — Automobile · Moto · Aviation · Metz</title>
 
@@ -120,9 +121,12 @@ nav a:hover,nav a.on{color:var(--a2)}
 .h-grid{position:absolute;inset:0;z-index:1;pointer-events:none;background-image:linear-gradient(rgba(79,158,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(79,158,255,.025) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 0%,transparent 100%)}
 .h-content{position:relative;z-index:2;padding:0 52px;max-width:900px}
 @media(max-width:600px){.h-content{padding:0 24px}}
-.h-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(79,158,255,.3);border-radius:30px;padding:5px 14px;margin-bottom:28px;font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--a2);background:rgba(79,158,255,.06);opacity:0;animation:fu .6s .4s forwards}
+.h-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(79,158,255,.3);border-radius:30px;padding:5px 14px;margin-bottom:0;font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--a2);background:rgba(79,158,255,.06);opacity:0;animation:fu .6s .4s forwards}
 .h-tag-dot{width:5px;height:5px;background:var(--accent);border-radius:50%;animation:blink 2s infinite}
-.h-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,8vw,120px);line-height:.92;letter-spacing:.03em;color:var(--text);opacity:0;animation:fu .8s .55s forwards}
+.h-name{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,8vw,120px);line-height:.92;letter-spacing:.03em;color:var(--text)}
+.h-name .word{display:inline-block;overflow:hidden;vertical-align:top}
+.h-name .word .inner{display:inline-block;transform:translateY(100%);opacity:0;animation:slideUp .7s cubic-bezier(.16,1,.3,1) forwards}
+.h-name br{display:block;content:''}
 .h-name em{font-style:normal;color:transparent;-webkit-text-stroke:1px rgba(236,234,230,.3)}
 .h-tagline{font-family:'Instrument Serif',serif;font-size:clamp(15px,2vw,19px);font-style:italic;color:var(--muted);margin:20px 0 36px;line-height:1.65;max-width:460px;opacity:0;animation:fu .7s .75s forwards}
 .h-ctas{display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fu .7s .9s forwards}
@@ -132,11 +136,12 @@ nav a:hover,nav a.on{color:var(--a2)}
 .btn-ghost:hover{background:var(--surface);border-color:rgba(255,255,255,.3)}
 .h-scroll{position:absolute;right:48px;bottom:48px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;opacity:0;animation:fi .8s 1.4s forwards}
 @media(max-width:768px){.h-scroll{display:none}}
+.h-hero-top{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:20px}
 .h-brand{
   font-family:'Bebas Neue',sans-serif;
   font-size:clamp(14px,1.8vw,22px);
   letter-spacing:.18em;color:var(--muted);
-  margin-bottom:16px;opacity:0;animation:fu .5s .2s forwards;
+  margin-bottom:0;opacity:0;animation:fu .5s .2s forwards;
 }
 
 /* LANGUE SELECTOR */
@@ -174,10 +179,17 @@ nav a:hover,nav a.on{color:var(--a2)}
 .scroll-bar{width:1px;height:52px;background:linear-gradient(to bottom,var(--accent),transparent);animation:sa 2.2s ease-in-out infinite}
 @keyframes sa{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}50.01%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @keyframes fu{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slideUp{from{transform:translateY(105%);opacity:0}to{transform:translateY(0);opacity:1}}
 @keyframes fi{from{opacity:0}to{opacity:1}}
 
 /* SECTIONS */
-section{padding:110px 0}
+section{padding:110px 0;position:relative}
+section+section::before{
+  content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:60%;height:1px;
+  background:linear-gradient(to right,transparent,rgba(79,158,255,.25),transparent);
+}
+@media(max-width:768px){section+section::before{width:85%}}
 @media(max-width:768px){section{padding:72px 0}}
 .wrap{max-width:1240px;margin:0 auto;padding:0 44px}
 @media(max-width:600px){.wrap{padding:0 20px}}
@@ -295,7 +307,8 @@ section{padding:110px 0}
 @media(min-width:521px) and (max-width:900px){.grid{columns:2;gap:10px}}
 @media(min-width:901px){.grid{columns:3;gap:14px}}
 .grid{column-gap:14px}
-.gi{break-inside:avoid;margin-bottom:14px;position:relative;border-radius:var(--r);overflow:hidden;cursor:none;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s,box-shadow .4s;display:block}
+.gi{break-inside:avoid;margin-bottom:14px;position:relative;border-radius:var(--r);overflow:hidden;cursor:none;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s,box-shadow .4s;display:block;will-change:transform}
+.gi img{width:100%;height:auto;display:block;transition:transform .6s cubic-bezier(.25,.46,.45,.94),filter .4s;filter:brightness(.9) saturate(1.05);will-change:transform}
 .gi.v{opacity:1;transform:none}
 .gi:hover{box-shadow:0 20px 60px rgba(0,0,0,.55),0 0 0 1px rgba(79,158,255,.12)}
 .gi img{width:100%;height:auto;display:block;transition:transform .6s cubic-bezier(.25,.46,.45,.94),filter .4s;filter:brightness(.9) saturate(1.05)}
@@ -393,7 +406,7 @@ footer p{font-size:11px;color:var(--dim);letter-spacing:.04em}
 .f-socials a:hover{color:var(--a2)}
 </style>
 <!-- GoatCounter Analytics -->
-<script data-goatcounter="https://nhn-photo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://nhn57k.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
@@ -462,9 +475,11 @@ footer p{font-size:11px;color:var(--dim);letter-spacing:.04em}
   <div class="h-bg"></div>
   <div class="h-grid"></div>
   <div class="h-content">
-    <p class="h-brand">shotby.nhn</p>
-    <div class="h-tag"><div class="h-tag-dot"></div><span data-i18n="hero_tag">Photographe — Metz, Grand Est</span></div>
-    <h1 class="h-name">NOHAN<br><em>PHOTO</em><br>GRAPHIE</h1>
+    <div class="h-hero-top">
+      <p class="h-brand">shotby.nhn</p>
+      <div class="h-tag"><div class="h-tag-dot"></div><span data-i18n="hero_tag">Photographe — Metz, Grand Est</span></div>
+    </div>
+    <h1 class="h-name" id="hero-title">NOHAN<br><em>PHOTO</em><br>GRAPHIE</h1>
     <p class="h-tagline" data-i18n="hero_sub">Là où les machines prennent vie.<br>Automobile, moto, aviation — capturés depuis Metz.</p>
     <div class="h-ctas">
       <a href="#gallery" class="btn-fill" data-i18n="btn_gallery">Voir la galerie →</a>
@@ -1005,6 +1020,81 @@ if(vc) vc.textContent = '—';
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') { closeLB(); }
 });
+
+// ── SPLIT TEXT HERO ──
+(function(){
+  const title = document.getElementById('hero-title');
+  if(!title) return;
+  
+  // Sauvegarder le HTML original avec les <br> et <em>
+  const lines = [
+    [{text:'NOHAN', em:false}],
+    [{text:'PHOTO', em:true}, {text:'', em:false}],
+    [{text:'GRAPHIE', em:false}]
+  ];
+  
+  title.innerHTML = '';
+  lines.forEach((line, li) => {
+    const lineDiv = document.createElement('div');
+    lineDiv.style.display = 'block';
+    
+    line.forEach(({text, em}) => {
+      if(!text) return;
+      text.split('').forEach((char, ci) => {
+        const word = document.createElement('span');
+        word.className = 'word';
+        const inner = document.createElement('span');
+        inner.className = 'inner';
+        inner.textContent = char;
+        inner.style.animationDelay = (0.5 + li * 0.12 + ci * 0.03) + 's';
+        if(em) {
+          inner.style.color = 'transparent';
+          inner.style.webkitTextStroke = '1px rgba(236,234,230,.3)';
+        }
+        word.appendChild(inner);
+        lineDiv.appendChild(word);
+      });
+    });
+    title.appendChild(lineDiv);
+  });
+})();
+
+// ── PARALLAXE GALERIE ──
+(function(){
+  const items = document.querySelectorAll('.gi');
+  const speeds = [0.04, 0.07, 0.03, 0.06, 0.05, 0.08, 0.04, 0.06, 0.03, 0.07, 0.05, 0.04, 0.06, 0.08, 0.03, 0.05, 0.07, 0.04, 0.06, 0.03, 0.08, 0.05, 0.04, 0.07, 0.06, 0.03, 0.05];
+  
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if(!ticking){
+      requestAnimationFrame(()=>{
+        const sy = window.scrollY;
+        items.forEach((item, i) => {
+          if(!item.classList.contains('v')) { ticking=false; return; }
+          const rect = item.getBoundingClientRect();
+          const centerY = rect.top + rect.height/2 - window.innerHeight/2;
+          const speed = speeds[i % speeds.length];
+          const img = item.querySelector('img');
+          if(img) img.style.transform = `translateY(${centerY * speed}px) scale(1.08)`;
+        });
+        ticking = false;
+      });
+      ticking = true;
+    }
+  });
+  
+  // Reset on hover
+  items.forEach(item => {
+    item.addEventListener('mouseenter', () => {
+      const img = item.querySelector('img');
+      if(img) img.style.transition = 'transform .4s ease, filter .4s';
+    });
+    item.addEventListener('mouseleave', () => {
+      const img = item.querySelector('img');
+      if(img) img.style.transition = 'transform .6s cubic-bezier(.25,.46,.45,.94), filter .4s';
+    });
+  });
+})();
 
 // ── NAV ACTIVE ──
 window.addEventListener('scroll', () => {
